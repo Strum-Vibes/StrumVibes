@@ -596,6 +596,118 @@
     }
 
 
+
+
+    /* NEW YEAR EARLY-BIRD — FESTIVE BUNTING FOR BEGINNER COURSE */
+
+    .beginner-bunting {
+      position: relative;
+      z-index: 3;
+      width: calc(100% + 12px);
+      height: 76px;
+      margin: 12px -6px -1px;
+      overflow: visible;
+      pointer-events: none;
+    }
+
+    .beginner-bunting svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      filter: drop-shadow(0 4px 5px rgba(0,0,0,.28));
+    }
+
+    .beginner-offer {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: -2px;
+      padding: 14px 15px;
+      border: 1px solid rgba(211,166,87,.55);
+      border-radius: 12px;
+      background: linear-gradient(115deg, rgba(211,166,87,.19), rgba(168,121,47,.055) 70%);
+      box-shadow: inset 0 0 24px rgba(211,166,87,.055), 0 8px 22px rgba(0,0,0,.14);
+    }
+
+    .beginner-offer-copy { min-width: 0; }
+
+    .beginner-offer-label {
+      display: block; color: var(--gold-light); font-size: 9px;
+      font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase;
+    }
+
+    .beginner-offer-copy strong {
+      display: block; margin-top: 4px; color: #f3dfb6;
+      font-family: var(--serif); font-size: 19px; font-weight: 400; line-height: 1.15;
+    }
+
+    .beginner-offer-date {
+      flex-shrink: 0; padding: 7px 9px;
+      border: 1px solid rgba(231,196,119,.48); border-radius: 7px;
+      background: rgba(3,7,7,.35);
+      color: var(--gold-light); font-size: 8px; font-weight: 800;
+      line-height: 1.5; letter-spacing: .7px; text-align: center; text-transform: uppercase;
+    }
+
+    .beginner-offer-date span {
+      display: block; color: #b99a62; font-size: 7px; letter-spacing: 1.1px;
+    }
+
+    /* BEGINNER COURSE OFFER PRICE — SCOPED TO COURSE 03 ONLY */
+    .beginner-course-price {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .beginner-course-price .regular-price {
+      color: #89908b;
+      font-family: var(--serif);
+      font-size: 19px;
+      text-decoration: line-through;
+      text-decoration-color: #d97878;
+      text-decoration-thickness: 1.5px;
+    }
+
+    .beginner-course-price .offer-price {
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    .beginner-course-price .price-period {
+      color: #7f8985;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .beginner-course-price .saving-tag {
+      padding: 4px 7px;
+      border: 1px solid rgba(211,166,87,.35);
+      border-radius: 5px;
+      color: var(--gold-light);
+      background: rgba(211,166,87,.09);
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 520px) {
+      .beginner-bunting { height: 62px; width: calc(100% + 8px); margin-left: -4px; margin-right: -4px; }
+      .beginner-offer { gap: 8px; padding: 12px 10px; }
+      .beginner-offer-copy strong { font-size: 16px; }
+    }
+
+
     /* PRICE */
 
     .course-price {
@@ -1660,6 +1772,10 @@
         font-size: 38px;
       }
 
+      .beginner-offer { margin-top: 20px; padding: 12px; gap: 8px; }
+      .beginner-offer-copy strong { font-size: 17px; }
+      .beginner-offer-date { padding: 6px 7px; font-size: 7px; }
+
 
       /* EXPANDED DETAILS */
 
@@ -2326,6 +2442,34 @@
 
             </div>
 
+            <div class="beginner-bunting" aria-hidden="true">
+              <svg viewBox="0 0 600 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 7 Q300 112 592 7" fill="none" stroke="#d3a657" stroke-width="3" stroke-linecap="round"/>
+                <path d="M8 7 Q300 112 592 7" fill="none" stroke="#f4d99d" stroke-width="1" stroke-dasharray="2 7" opacity=".8"/>
+                <g stroke="#f7e6c3" stroke-opacity=".45" stroke-width="1">
+                  <path d="M42 19 L70 28 L53 59 Z" fill="#d94343"/>
+                  <path d="M104 39 L132 47 L115 78 Z" fill="#ed8eae"/>
+                  <path d="M166 57 L194 64 L177 94 Z" fill="#fff4e8"/>
+                  <path d="M228 72 L256 77 L239 106 Z" fill="#4caa70"/>
+                  <path d="M290 80 L318 82 L301 111 Z" fill="#e9bd45"/>
+                  <path d="M352 77 L380 72 L363 106 Z" fill="#d94343"/>
+                  <path d="M414 64 L442 57 L425 94 Z" fill="#ed8eae"/>
+                  <path d="M476 47 L504 39 L487 78 Z" fill="#fff4e8"/>
+                  <path d="M538 28 L566 19 L549 59 Z" fill="#4caa70"/>
+                </g>
+                <g fill="#e9bd45" opacity=".95">
+                  <circle cx="8" cy="7" r="4"/><circle cx="592" cy="7" r="4"/>
+                </g>
+              </svg>
+            </div>
+            <div class="beginner-offer">
+              <div class="beginner-offer-copy">
+                <span class="beginner-offer-label">✦ New Year Early-Bird</span>
+                <strong>A Fresh Start. A New Skill.</strong>
+              </div>
+              <div class="beginner-offer-date">10 Jan 2027<span>Limited Offer Ends</span></div>
+            </div>
+
 
             <h3>
 
@@ -2344,15 +2488,15 @@
             </p>
 
 
-            <div class="course-price">
+            <div class="beginner-course-price">
 
-              <strong>
-                ₹4,299
-              </strong>
+              <span class="regular-price">₹5,999</span>
 
-              <span>
-                / COURSE
-              </span>
+              <strong class="offer-price">₹4,999</strong>
+
+              <span class="price-period">/ COURSE</span>
+
+              <span class="saving-tag">Save ₹1,000</span>
 
             </div>
 
